@@ -1,0 +1,1 @@
+import{h as a}from"./index-BHzuNE_E.js";import{f as r,e as o}from"./date-b1f78dea-R4f_QjVQ.js";import{a as m,f as i}from"./string-068ce30a-PQfpzwAu.js";const n=({name:t,time:s,now:e})=>a("div",{class:"head"},a("div",{class:"name"},m(i(t),20)),a("div",{class:"time",title:r(s)},o(s,e)));export{n as C};
